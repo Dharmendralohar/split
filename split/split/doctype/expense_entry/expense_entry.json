@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-01-08 23:26:47.805251",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "paid",
+  "split",
+  "split_method",
+  "section_break_in8u",
+  "date",
+  "amount",
+  "currency",
+  "column_break_iwno",
+  "description",
+  "notes",
+  "section_break_ksjo",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "paid",
+   "fieldtype": "Link",
+   "label": "Paid",
+   "options": "User"
+  },
+  {
+   "fieldname": "split",
+   "fieldtype": "Table",
+   "label": "Split",
+   "options": "Expense Split"
+  },
+  {
+   "fieldname": "section_break_in8u",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "options": "currency"
+  },
+  {
+   "default": "INR",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Currency",
+   "options": "Currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_iwno",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "section_break_ksjo",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Expense Entry",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "Equally",
+   "fieldname": "split_method",
+   "fieldtype": "Select",
+   "label": "Split Method",
+   "options": "Equally\nManual",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "Split Ledger Entry",
+   "link_fieldname": "expense"
+  }
+ ],
+ "modified": "2026-01-18 13:51:55.644767",
+ "modified_by": "Administrator",
+ "module": "Split",
+ "name": "Expense Entry",
+ "owner": "dharmendra@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
